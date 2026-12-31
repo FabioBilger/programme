@@ -19,6 +19,7 @@ WheelZoom gibt es nur für den Mac.
 - Zoomt überall, wo ⌘+ und ⌘- zoomen, zum Beispiel in Browsern, Lightroom oder Vorschau
 - Taste halten und Mausrad drücken: zurück auf 100 %
 - Taste, Tempo und Drehrichtung einstellbar
+- Verwendung auch mit Trackpad oder Magic Mouse möglich
 - Gilt für alle Programme oder nur für ausgewählte
 - Startet auf Wunsch automatisch mit dem Mac
 
@@ -28,7 +29,6 @@ Die Einstellungen öffnest du über die Lupe in der Menüleiste.
 
 - macOS 14 oder neuer
 - Mac mit Apple-Chip oder Intel
-- Eine Maus mit Mausrad
 
 ## Installation
 
