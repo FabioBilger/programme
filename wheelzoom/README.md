@@ -10,7 +10,7 @@ Befehlstaste (Command) halten, am Mausrad drehen, schon zoomst du.
 
 Version 1.0
 
-- **Mac:** [WheelZoom-1.0.dmg herunterladen](https://github.com/FabioBilger/programme/releases/download/wheelzoom-1.0/WheelZoom-1.0.dmg) (0,9 MB)
+- **Mac:** [WheelZoom-1.0.dmg herunterladen](https://github.com/FabioBilger/programme/releases/download/wheelzoom-1.0/WheelZoom-1.0.dmg) (0,6 MB)
 
 WheelZoom gibt es nur für den Mac.
 
